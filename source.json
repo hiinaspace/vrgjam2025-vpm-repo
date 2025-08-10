@@ -1,28 +1,20 @@
 {
-    "name":"Example Listing",
-    "id":"com.vrchat.example-listing",
-    "url":"https://vrchat-community.github.io/template-package-listing/index.json",
+    "name":"/vrg/ game jam 2025 VPM listing",
+    "id":"party.vrg.jam.listing",
+    "url":"https://hiinaspace.github.io/vrgjam2025-vpm-repo/index.json",
     "author":{
-        "email":"developer@vrchat.com",
-        "name":"VRChat",
-        "url":"https://hello.vrchat.com"
+        "email":"hiina@hiina.space",
+        "name":"Hiina",
+        "url":"https://vrg.party"
     },
-    "description":"Example listing of VRChat packages",
+    "description":"VPM packages useful for the /vrg/ game jam 2025.",
     "infoLink":{
-        "url":"http://github.com/vrchat-community/template-package-listing",
+        "url":"http://github.com/hiinaspace/vrgjam2025-vpm-repo",
         "text":"View on GitHub"
     },
     "bannerUrl":"banner.png",
     "githubRepos":[
-        "vrchat-community/clientsim"
-    ],
-    "packages":[
-        {
-            "name":"com.vrchat.udonsharp",
-            "releases":[
-                "https://github.com/vrchat-community/UdonSharp/releases/download/1.1.7/com.vrchat.UdonSharp.zip",
-                "https://github.com/vrchat-community/UdonSharp/releases/download/1.1.6/com.vrchat.UdonSharp-1.1.6.zip"
-            ]
-        }
+        "hiinaspace/mugi",
+        "hiinaspace/vrgjam2025-submission-helper"
     ]
 }
